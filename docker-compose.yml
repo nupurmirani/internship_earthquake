@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  aws-glue:
+    image: public.ecr.aws/glue/aws-glue-libs:5
+    container_name: aws-glue1
+    working_dir: /home/hadoop/workspace
+    volumes:
+      - ./workspace:/home/hadoop/workspace
+    stdin_open: true
+    tty: true
+    ports:
+      - "4040:4040" 
